@@ -1,0 +1,169 @@
+/* ===================================================
+   Home.css – Component-level styles for Home
+   UC7: Layout, card, input, logo, error styling
+   =================================================== */
+
+/* ---------- Layout wrapper ---------- */
+.home-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-page);
+}
+
+/* ---------- Header bar ---------- */
+.home-header {
+  background: var(--bl-navy);
+  color: var(--white);
+  padding: 0.75rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+}
+
+.header-brand {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  color: var(--bl-gold);
+}
+
+.header-tagline {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.65);
+  font-style: italic;
+}
+
+/* ---------- Main area ---------- */
+.home-main {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+}
+
+/* ---------- Card ---------- */
+.home-card {
+  background: var(--bl-orange);
+  border: 5px solid var(--bl-navy);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 2.5rem 2rem;
+  width: 100%;
+  max-width: 660px;
+  box-shadow: var(--shadow-card), 0 0 0 3px var(--bl-gold);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* ---------- Title (UC1 + UC2) ---------- */
+.home-title {
+  color: var(--bl-navy);
+  text-align: center;
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  text-shadow: 0 1px 0 rgba(255,255,255,0.3);
+  width: 100%;
+}
+
+/* ---------- Logo (UC3 + UC4) ---------- */
+.home-logo {
+  width: 180px;
+  max-width: 60%;
+  background: var(--white);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+}
+
+.home-logo:hover {
+  transform: scale(1.04);
+  box-shadow: 0 6px 20px rgba(27,44,107,0.25);
+}
+
+/* ---------- Input group (UC5 + UC6) ---------- */
+.input-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.input-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--bl-navy);
+  letter-spacing: 0.3px;
+}
+
+.home-input {
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  font-size: 1rem;
+  font-family: 'Source Sans 3', sans-serif;
+  border: 2px solid var(--bl-navy);
+  border-radius: var(--radius-sm);
+  background: var(--white);
+  color: var(--text-primary);
+  outline: none;
+  transition: var(--transition);
+}
+
+.home-input:focus {
+  border-color: var(--bl-navy-light);
+  box-shadow: 0 0 0 3px rgba(27,44,107,0.18);
+}
+
+/* UC6: Error message */
+.error-output {
+  margin-left: 4px;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--error-color);
+  min-height: 1rem;
+}
+
+/* ---------- About section (UC7) ---------- */
+.about-section {
+  width: 100%;
+  color: var(--bl-navy);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  border-top: 2px solid rgba(27,44,107,0.25);
+  padding-top: 1.25rem;
+}
+
+.about-intro {
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.about-list {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.about-list li {
+  font-weight: 600;
+}
+
+.about-section strong {
+  color: var(--bl-navy);
+  font-weight: 700;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 540px) {
+  .home-card {
+    padding: 1.75rem 1.25rem;
+  }
+  .home-logo {
+    width: 140px;
+  }
+}
